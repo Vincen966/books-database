@@ -1,0 +1,232 @@
+======================================================================
+  🧪 TEST SUITE exporters.py
+  Data: 2026-02-12 10:47:12
+  Output salvato in: test_results/exporters_test_20260212_104712.txt
+======================================================================
+
+⏳ Inizializzazione database manager...
+⏳ Inizializzazione exporter...
+✅ Setup completato
+
+
+======================================================================
+  TEST 1: CSV EXPORT - ALL BOOKS
+======================================================================
+
+📄 File creato: exports\books_20260212_104712.csv
+   Nome: books_20260212_104712.csv
+   Dimensione: 1626.07 KB
+   Righe totali: 1000 (1 header + 999 data)
+   Colonne: 10
+
+   📋 Header: id, title, price, rating, availability...
+
+   📚 Prime 3 righe:
+   1. A Light in the Attic - £51.77
+   2. Tipping the Velvet - £53.74
+   3. Soumission - £50.1
+
+   ✅ Test CSV all books: OK
+
+======================================================================
+  TEST 2: CSV EXPORT - CATEGORY
+======================================================================
+
+📄 File creato: exports\Fiction_20260212.csv
+   Categoria: Fiction
+   Dimensione: 103.60 KB
+   Libri Fiction: 65
+
+   ✅ Test CSV category: OK
+
+======================================================================
+  TEST 3: CSV EXPORT - STATISTICS
+======================================================================
+
+📄 File creato: exports\category_stats_20260212.csv
+   Dimensione: 2.42 KB
+   Categorie: 50
+
+   📊 Top 5 categorie per numero libri:
+   1. Default                    152 libri - £34.39
+   2. Nonfiction                 110 libri - £34.26
+   3. Sequential Art              75 libri - £34.57
+   4. Add a comment               67 libri - £35.8
+   5. Fiction                     65 libri - £36.07
+
+   ✅ Test CSV statistics: OK
+
+======================================================================
+  TEST 4: JSON EXPORT - ALL BOOKS
+======================================================================
+
+📄 File creato: exports\books_20260212.json
+   Dimensione: 1807.21 KB
+   Libri totali: 999
+
+   📚 Primo libro nel JSON:
+   ID: 1
+   Title: A Light in the Attic
+   Price: £51.77
+   Rating: 3/5
+   Category: Poetry
+
+   ✅ Test JSON all books: OK
+
+======================================================================
+  TEST 5: JSON EXPORT - CATEGORY
+======================================================================
+
+📄 File creato: exports\Fiction_20260212.json
+   Categoria: Fiction
+   Dimensione: 111.91 KB
+   Struttura JSON:
+     category: Fiction
+     total_books: 65
+     books: 65 items
+
+   ✅ Test JSON category: OK
+
+======================================================================
+  TEST 6: JSON EXPORT - STATISTICS
+======================================================================
+
+📄 File creato: exports\statistics_20260212.json
+   Dimensione: 12.40 KB
+
+   📊 Sezioni statistiche:
+     • summary
+     • price_statistics
+     • rating_distribution
+     • category_statistics
+     • top_categories
+     • availability
+
+   💰 Price Statistics:
+     Average: £35.07
+     Min: £10.0
+     Max: £59.99
+
+   ⭐ Rating Distribution:
+     1★: 226 libri
+     2★: 196 libri
+     3★: 203 libri
+     4★: 179 libri
+     5★: 195 libri
+
+   ✅ Test JSON statistics: OK
+
+======================================================================
+  TEST 7: MARKDOWN REPORT
+======================================================================
+
+📄 File creato: exports\report_20260212.md
+   Dimensione: 2.58 KB
+   Righe totali: 103
+   Sezioni (##): 8
+   Righe tabelle: 49
+
+   📝 Prime 10 righe:
+   1. # 📚 Books Database Report
+   2. 
+   3. **Generated**: 2026-02-12 10:47:13
+   4. 
+   5. ---
+   6. 
+   7. ## 📊 Overview
+   8. 
+   9. - **Total Books**: 999
+   10. - **Total Categories**: 50
+
+   ✅ Test Markdown report: OK
+
+======================================================================
+  TEST 8: MARKDOWN CATEGORY REPORT
+======================================================================
+
+📄 File creato: exports\Fiction_report.md
+   Categoria: Fiction
+   Dimensione: 5.15 KB
+   Righe totali: 88
+   Libri nella tabella: 65
+
+   ✅ Test Markdown category: OK
+
+======================================================================
+  TEST 9: EXPORT ALL FORMATS
+======================================================================
+
+📦 Export multiplo con base_name: test_multi
+   File generati: 5
+
+   📁 File creati:
+     • csv_books            test_multi_books.csv                      1626.07 KB
+     • csv_stats            test_multi_stats.csv                         2.42 KB
+     • json_books           test_multi_books.json                     1807.21 KB
+     • json_stats           test_multi_stats.json                       12.40 KB
+     • markdown_report      test_multi_report.md                         2.58 KB
+
+   📊 Dimensione totale: 3450.67 KB
+
+   ✅ Test export all formats: OK
+
+======================================================================
+  TEST 10: EXPORT SUMMARY
+======================================================================
+
+📊 Riepilogo directory exports/
+   Directory: C:\Users\utente\progetto_books\exports
+   File totali: 17
+
+   📁 Ultimi 10 file (ordinati per data):
+
+   Nome                                          Dim (KB)   Modificato
+   --------------------------------------------------------------------------------
+   test_multi_report.md                          2.58       2026-02-12T10:47:13
+   test_multi_stats.json                         12.40      2026-02-12T10:47:13
+   test_multi_books.json                         1807.21    2026-02-12T10:47:13
+   test_multi_stats.csv                          2.42       2026-02-12T10:47:13
+   test_multi_books.csv                          1626.07    2026-02-12T10:47:13
+   Fiction_report.md                             5.15       2026-02-12T10:47:13
+   report_20260212.md                            2.58       2026-02-12T10:47:13
+   statistics_20260212.json                      12.40      2026-02-12T10:47:13
+   Fiction_20260212.json                         111.91     2026-02-12T10:47:13
+   books_20260212.json                           1807.21    2026-02-12T10:47:13
+
+   📈 Statistiche per tipo:
+     CSV files: 9
+     JSON files: 5
+     Markdown files: 3
+
+   💾 Dimensione totale exports: 7122.38 KB (6.96 MB)
+
+   ✅ Test export summary: OK
+
+======================================================================
+  TEST 11: FILE VERIFICATION
+======================================================================
+
+🔍 Verifica integrità file esportati...
+   ✅ CSV readable: 999 righe
+   ✅ JSON parseable: 999 items
+   ✅ Markdown readable: 2418 caratteri
+   ✅ Consistenza CSV-JSON: OK
+
+   ✅ Test file verification: OK
+
+======================================================================
+  📊 RISULTATI TEST SUITE
+======================================================================
+
+   ✅ Test passati: 11/11
+   ❌ Test falliti: 0/11
+
+   🎉 TUTTI I TEST PASSATI CON SUCCESSO!
+
+======================================================================
+
+📁 Risultati completi salvati in: test_results/exporters_test_20260212_104712.txt
+======================================================================
+
+📦 File nella directory exports/: 19
+======================================================================

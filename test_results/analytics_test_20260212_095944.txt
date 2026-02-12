@@ -1,0 +1,267 @@
+======================================================================
+  🧪 TEST SUITE analytics.py
+  Data: 2026-02-12 09:59:44
+  Output salvato in: test_results/analytics_test_20260212_095944.txt
+======================================================================
+
+⏳ Inizializzazione database manager...
+⏳ Inizializzazione analytics...
+✅ Setup completato
+
+
+======================================================================
+  TEST 1: STATISTICHE PREZZI
+======================================================================
+
+📊 Statistiche Descrittive:
+   Totale libri: 999
+   Prezzo minimo: £10.0
+   Prezzo massimo: £59.99
+   Prezzo medio: £35.07
+   Prezzo mediano: £36.0
+   Deviazione standard: £14.45
+   Range: £49.99
+
+📈 Percentili:
+   25° percentile: £22.1
+   75° percentile: £47.51
+   90° percentile: £54.86
+
+💰 Classificazione per Fasce:
+   Budget (<£20): 196 libri
+   Mid-range (£20-40): 400 libri
+   Premium (>£40): 403 libri
+
+   ✅ Test classificazione: OK (999 libri)
+
+======================================================================
+  TEST 2: TOP & BOTTOM LIBRI PER PREZZO
+======================================================================
+
+💎 Top 5 Libri Più Costosi:
+   1. The Perfect Play (Play by Play #1)                 £ 59.99
+   2. Last One Home (New Beginnings #1)                  £ 59.98
+   3. Civilization and Its Discontents                   £ 59.95
+   4. The Barefoot Contessa Cookbook                     £ 59.92
+   5. The Diary of a Young Girl                          £ 59.90
+
+💵 Top 5 Libri Più Economici:
+   1. An Abundance of Katherines                         £ 10.00
+   2. The Origin of Species                              £ 10.01
+   3. The Tipping Point: How Little Things Can Make a Bi £ 10.02
+   4. Patience                                           £ 10.16
+   5. Greek Mythic History                               £ 10.23
+
+   ✅ Test top/bottom: OK
+
+======================================================================
+  TEST 3: ANALISI RATING
+======================================================================
+
+⭐ Distribuzione Rating:
+   ★☆☆☆☆ (1):  226 libri ( 22.6%) ███████████
+   ★★☆☆☆ (2):  196 libri ( 19.6%) █████████
+   ★★★☆☆ (3):  203 libri ( 20.3%) ██████████
+   ★★★★☆ (4):  179 libri ( 17.9%) ████████
+   ★★★★★ (5):  195 libri ( 19.5%) █████████
+
+📊 Statistiche Rating:
+   Media: 2.92/5
+   Mediana: 3/5
+   Moda (più frequente): 1/5
+
+🏆 Top 5 Libri con 5 Stelle:
+   1. An Abundance of Katherines                         (£10.0)
+   2. Greek Mythic History                               (£10.23)
+   3. The Power Greens Cookbook: 140 Delicious Superfood (£11.05)
+   4. Dear Mr. Knightley                                 (£11.21)
+   5. The Darkest Corners                                (£11.33)
+
+   ✅ Test rating: OK
+
+======================================================================
+  TEST 4: ANALISI CATEGORIE
+======================================================================
+
+📚 Top 10 Categorie Più Popolari:
+    1. Default                              152 libri
+    2. Nonfiction                           110 libri
+    3. Sequential Art                        75 libri
+    4. Add a comment                         67 libri
+    5. Fiction                               65 libri
+    6. Young Adult                           54 libri
+    7. Fantasy                               47 libri
+    8. Romance                               35 libri
+    9. Mystery                               32 libri
+   10. Food and Drink                        30 libri
+
+📖 Bottom 5 Categorie Meno Popolari:
+   1. Academic                               1 libri
+   2. Adult Fiction                          1 libri
+   3. Crime                                  1 libri
+   4. Cultural                               1 libri
+   5. Erotica                                1 libri
+
+⭐ Top 10 Categorie per Rating Medio:
+    1. Adult Fiction                       5.00/5 ★★★★★
+    2. Erotica                             5.00/5 ★★★★★
+    3. Novels                              5.00/5 ★★★★★
+    4. Christian Fiction                   4.17/5 ★★★★☆
+    5. Health                              3.75/5 ★★★☆☆
+    6. Art                                 3.62/5 ★★★☆☆
+    7. Poetry                              3.53/5 ★★★☆☆
+    8. Humor                               3.40/5 ★★★☆☆
+    9. Spirituality                        3.33/5 ★★★☆☆
+   10. Young Adult                         3.30/5 ★★★☆☆
+
+   ✅ Test categorie: OK
+
+======================================================================
+  TEST 5: STATISTICHE DETTAGLIATE CATEGORIE
+======================================================================
+
+📊 Statistiche Top 10 Categorie:
+
+Categoria                 Libri    Prezzo Avg   Rating Avg   Range Prezzo
+------------------------------------------------------------------------------------------
+Default                   152      £34.39       2.8          £10.23 - £58.87
+Nonfiction                110      £34.26       2.9          £11.68 - £59.90
+Sequential Art            75       £34.57       3.0          £10.16 - £57.62
+Add a comment             67       £35.80       2.8          £10.02 - £59.15
+Fiction                   65       £36.07       3.2          £10.60 - £59.98
+Young Adult               54       £35.45       3.3          £10.00 - £58.14
+Fantasy                   47       £39.75       3.0          £12.16 - £58.75
+Romance                   35       £33.93       2.6          £11.10 - £59.99
+Mystery                   32       £31.72       2.9          £10.69 - £59.48
+Food and Drink            30       £31.41       2.9          £11.05 - £59.92
+
+   ✅ Test statistiche categorie: OK
+
+======================================================================
+  TEST 6: CONFRONTO CATEGORIE
+======================================================================
+
+🔄 Confronto: Default vs Nonfiction
+
+Default:
+   Totale libri: 152
+   Prezzo medio: £34.39
+   Rating medio: 2.84/5
+   Range prezzi: £10.23 - £58.87
+
+Nonfiction:
+   Totale libri: 110
+   Prezzo medio: £34.26
+   Rating medio: 2.88/5
+   Range prezzi: £11.68 - £59.9
+
+📊 Differenze:
+   Prezzo: £0.13 (più caro: Default)
+   Rating: 0.04 (peggiore: Nonfiction)
+   Libri: 42 (più libri: Default)
+
+   ✅ Test confronto: OK
+
+======================================================================
+  TEST 7: CORRELAZIONE PREZZO-RATING
+======================================================================
+
+📈 Analisi Correlazione:
+   Coefficiente di Pearson: 0.028
+   Interpretazione: Correlazione debole/nulla positiva (prezzi alti → rating alti)
+   Campione: 999 libri
+
+   💡 Non c'è relazione significativa tra prezzo e rating
+
+   ✅ Test correlazione: OK
+
+======================================================================
+  TEST 8: ANALISI DISPONIBILITÀ
+======================================================================
+
+📦 Riepilogo Disponibilità:
+   Totale libri: 999
+   In stock: 999 (100.0%)
+   Out of stock: 0
+
+   ✅ Tutti i libri sono disponibili!
+
+   ✅ Test availability: OK
+
+======================================================================
+  TEST 9: DATABASE SUMMARY
+======================================================================
+
+📊 OVERVIEW:
+   Totale libri: 999
+   Totale categorie: 50
+   In stock: 999 (100.0%)
+
+💰 PREZZI:
+   Media: £35.07
+   Mediana: £36.0
+   Range: £10.0 - £59.99
+   Valore totale catalogo: £35,034.93
+
+⭐ RATING:
+   Media: 2.92/5
+   Mediana: 3/5
+   Moda: 1/5
+
+   ✅ Test summary: OK
+
+======================================================================
+  TEST 10: STORICO SCRAPING
+======================================================================
+
+📅 Ultime 1 Esecuzioni Scraping:
+
+ID    Data                 Libri    Errori   Durata (s)   Status
+---------------------------------------------------------------------------
+1     2026-02-11T07:45:03  1000     0        2470.3       completed
+
+   Totale esecuzioni: 1
+
+   ✅ Test history: OK
+
+======================================================================
+  TEST 11: REPORT TESTUALE
+======================================================================
+
+╔══════════════════════════════════════════════════════════╗
+║           BOOKS DATABASE - SUMMARY REPORT                ║
+╚══════════════════════════════════════════════════════════╝
+
+📊 OVERVIEW
+   Total Books: 999
+   Total Categories: 50
+   In Stock: 999 (100.0%)
+
+💰 PRICES
+   Average: £35.07
+   Median: £36.0
+   Range: £10.0 - £59.99
+   Total Value: £35034.93
+
+⭐ RATINGS
+   Average: 2.92/5
+   Median: 3/5
+   Mode: 1/5
+
+📚 TOP 5 CATEGORIES
+   1. Default                        (152 books)   2. Nonfiction                     (110 books)   3. Sequential Art                 (75 books)   4. Add a comment                  (67 books)   5. Fiction                        (65 books) Report generated: 2026-02-12T08:59:44.343961════════════════════════════════════════════════════════════
+   ✅ Test report: OK
+
+======================================================================
+  📊 RISULTATI TEST SUITE
+======================================================================
+
+   ✅ Test passati: 11/11
+   ❌ Test falliti: 0/11
+
+   🎉 TUTTI I TEST PASSATI CON SUCCESSO!
+
+======================================================================
+
+📁 Risultati completi salvati in: test_results/analytics_test_20260212_095944.txt
+======================================================================
